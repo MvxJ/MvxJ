@@ -6,11 +6,12 @@
 <div style="width=100%;display:flex;justify-content:space-around;">
     <div style="width:47%;">
         <ul>
-            <li>🎓 I'm 24 years old IT student.</li>
-            <li>💻 Currently working in PHP & Symfony</li>
+            <li>🎓 I'm 26 years old</li>
+            <li>💻 Currently working in PHP & Symfony / Python & FastAPI</li>
             <li>🏭 Building web application using Symfony!</li>
             <li>🏭 Building shops using Shopware!</li>
             <li>🐛 I like creating plugins & resolving bugs</li>
+            <li>🤖 I like to create AI agents that can solve every day problems</li>
             <li>📫 How to reach me: <a href="mailto:maksymilianjachymczak@gmail.com">maksymilianjachymczak@gmail.com</a></li>
         </ul>
     </div>
