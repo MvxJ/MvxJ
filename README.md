@@ -1,78 +1,98 @@
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fe428e,100:a9fef7&height=180&section=header&text=Maksymilian%20Jachymczak&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Lead%20Backend%20Developer&descSize=16&descAlignY=58" alt="header" />
+</p>
 
-### 
-<h1>Hi there I'm Max 👋</p>
+<p align="center">
+  <a href="https://maksymilianjachymczak.pages.dev/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FE428E&center=true&vCenter=true&width=600&lines=Backend+systems+in+PHP+%26+Python+%F0%9F%90%98%F0%9F%90%8D;Building+AI+agents+%26+MCP+servers+%F0%9F%A4%96;Shopware+e-commerce+platforms+%F0%9F%9B%92;Symfony+%E2%80%A2+FastAPI+%E2%80%A2+Pydantic+%E2%80%A2+LangChain" alt="Typing SVG" />
+  </a>
+</p>
 
-### About me:
-<div style="width=100%;display:flex;justify-content:space-around;">
-    <div style="width:47%;">
-        <ul>
-            <li>🎓 I'm 26 years old</li>
-            <li>💻 Currently working in PHP & Symfony / Python & FastAPI</li>
-            <li>🏭 Building web application using Symfony!</li>
-            <li>🏭 Building shops using Shopware!</li>
-            <li>🐛 I like creating plugins & resolving bugs</li>
-            <li>🤖 I like to create AI agents that can solve every day problems</li>
-            <li>📫 How to reach me: <a href="mailto:maksymilianjachymczak@gmail.com">maksymilianjachymczak@gmail.com</a></li>
-        </ul>
-    </div>
-</div>
+<p align="center">
+  <a href="https://maksymilianjachymczak.pages.dev/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=astro&logoColor=white" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/maksymilian-jachymczak/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:maksymilianjachymczak@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=MvxJ&style=for-the-badge&color=fe428e&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-<hr>
+---
 
-### My GitHub statistics:
-<div style="width=100%;display:flex;justify-content:space-around">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MvxJ&show_icons=true&theme=radical" >
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MvxJ&layout=compact&theme=radical&hide=css,html" >
-</div>
+### 👨‍💻 About me
 
-<hr>
+I'm a **Senior Software Engineer** with **6+ years** of experience, focused on building efficient backend systems and automating processes with **PHP** and **Python**. I care about clean architecture, code quality and solutions that solve real business problems 🤝.
 
-### Technologies I'm using:
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-<!-- ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) -->
+- 🌍 **Senior Software Engineer @ [ActiveCampaign](https://www.activecampaign.com/)** — backend services in Symfony & FastAPI, REST/GraphQL APIs, MCP servers and AI agents shipped to tens of thousands of customers
+- 🛒 **Lead Backend Developer @ [Crehler](https://crehler.com/)** — e-commerce platforms and plugins built on **Shopware**
+- 🤖 Working at the intersection of **backend & AI** — LangChain, LangGraph, FastMCP, Pydantic
+- 🧱 I also build SPA business-card sites and WordPress projects (incl. a parish website I've maintained solo since 2023)
+- 🎓 MSc in Applied Computer Science (Digital Business Transformation) @ WSEI Kraków
+- 📚 Always reading technical books to keep up with best practices
+- 🏋️ After hours: gym & 🏔️ mountain hiking
 
-<hr>
+---
 
-### Operating systems
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Mac OS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0)
+### 🛠️ Tech stack
 
-<hr>
+**Backend & AI**
 
-### Editors
-![PhpStorm](https://img.shields.io/badge/phpstorm-143?style=for-the-badge&logo=phpstorm&logoColor=black&color=black&labelColor=darkorchid)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=php,symfony,python,fastapi,wordpress,graphql&theme=dark" alt="Backend" />
+  <br/>
+  <img src="https://img.shields.io/badge/Shopware-189EFF?style=for-the-badge&logo=shopware&logoColor=white" alt="Shopware"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/MCP%20%2F%20FastMCP-111111?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+</p>
 
+**Frontend**
 
-<!--
-**MvxJ/MvxJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://skillicons.dev/icons?i=ts,js,react,vue,bootstrap,jquery&theme=dark" alt="Frontend" />
 
-Here are some ideas to get you started:
+**Databases**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis&theme=dark" alt="Databases" />
+
+**DevOps, testing & tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,grafana,cypress,phpstorm,vscode&theme=dark" alt="Tools" />
+  <br/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+</p>
+
+---
+
+### 📊 GitHub stats
+
+<!-- Generated daily by .github/workflows/stats.yml – no external API that can go down -->
+<p align="center">
+  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="100%" alt="Profile details" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="Stats" />
+  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Most commit language" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+  <img src="./profile-summary-card-output/radical/4-productive-time.svg" width="49%" alt="Productive time" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MvxJ&theme=radical&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+### 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MvxJ/MvxJ/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MvxJ/MvxJ/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/MvxJ/MvxJ/output/github-snake.svg" />
+</picture>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a9fef7,100:fe428e&height=100&section=footer" alt="footer" />
+</p>
